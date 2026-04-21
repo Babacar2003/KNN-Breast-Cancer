@@ -1,2 +1,2 @@
 # KNN-Breast-Cancer
-Predicted Benign and Malignant Cancer Using Machine Learning
+This project builds a machine‑learning model to classify breast tumors as benign or malignant using diagnostic features from the Breast Cancer Wisconsin dataset. After preparing and scaling the data, I trained and evaluated classification models to identify patterns that distinguish healthy tissue from cancerous tissue. Model performance was measured using accuracy, precision, recall, F1‑score, and a confusion matrix. I also tuned key hyperparameters to improve predictive accuracy. The final model provides a reliable, data‑driven approach to supporting early cancer detection.
